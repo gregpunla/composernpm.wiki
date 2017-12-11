@@ -47,6 +47,8 @@ composer install is primarily used in the 'deploying phase' to install our appli
 
 For more understanding let's have an hands on example.
 
+Let's have larvel Install first: run laravel new nameofproject
+
 Let's use the package https://github.com/barryvdh/laravel-debugbar as example.
 
 add this to require section of composer.json:
@@ -67,14 +69,13 @@ change added package to.
 
 "barryvdh/laravel-debugbar": "2.4.3"
 
-We should avoid using * for versions.
+tip: We should avoid using * for versions.
+tip: we can also use composer require new/package ~2.5
 
+**Using --no-dev**
 
+** see hands on example
 
+** Using --optimize-autoloader
 
-
-
-
-
-
-
+** see hands on example
