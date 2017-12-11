@@ -5,6 +5,7 @@ Composer is a tool for dependency management in PHP. It allows you to declare th
 It helps us installing/updating various requirements/components for our app such as Laravel framework, Doctrine, lodash etc..
 
 https://getcomposer.org/doc/00-intro.md
+https://www.apachefriends.org/download.html
 
 for composer properties in details we can review this link: https://getcomposer.org/doc/04-schema.md#require-dev
 
@@ -46,7 +47,27 @@ composer install is primarily used in the 'deploying phase' to install our appli
 
 For more understanding let's have an hands on example.
 
-for Composer Install first, let's use the package https://github.com/barryvdh/laravel-debugbar as example.
+Let's use the package https://github.com/barryvdh/laravel-debugbar as example.
+
+add this to require section of composer.json:
+
+"barryvdh/laravel-debugbar": "3.0.0"
+
+tip: composer show - to show all installed packages.
+
+then run composer install
+
+**see hands on example
+
+then run composer update
+
+**see hands on example
+
+change added package to.
+
+"barryvdh/laravel-debugbar": "2.4.3"
+
+We should avoid using * for versions.
 
 
 
