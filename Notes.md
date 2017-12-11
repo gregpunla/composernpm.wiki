@@ -92,8 +92,8 @@ basically npm makes it easy for JavaScript developers to share and reuse code, a
 
 Node Js Installation: https://nodejs.org/en/download/
 Once Installed, run _npm init_
-
-Tip: Entry point is the javascript file that will be invoked when consumers of your module “require” it, this file will include the main logic for your module, or if it is a large module you can export public functions found with other files (typically in the lib directory) Laravel's default entry point is webpack.mix.js
+Input name then just enter all the way.
+then run npm install
 
 Tip: npm list - to show all installed packages.
 
@@ -117,3 +117,5 @@ npm install gulp@3.9.0
 Some Options:
 --save-dev is used to save the package for development purpose. Example: unit tests, minification.
 --save is used to save the package required for the application to run mostly packages that are needed for production.
+
+npm install --production
