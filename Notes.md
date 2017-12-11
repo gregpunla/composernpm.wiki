@@ -105,10 +105,10 @@ for this we will use the package: https://www.npmjs.com/package/gulp
 
 Installing gulp:
 copy this to package.json
-,
+
   "dependencies": {
     "gulp": "3.9.0"
-  },
+  }
 
 or just run 
 
