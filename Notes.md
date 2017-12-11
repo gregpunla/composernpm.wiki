@@ -1,3 +1,5 @@
+# PART I
+
 ### What is Composer?
 
 Composer is a tool for dependency management in PHP. It allows you to declare the libraries your project depends on and it will manage (install/update) them for you.
@@ -79,3 +81,39 @@ tip: we can also use composer require new/package ~2.5
 ** Using --optimize-autoloader**
 
 ** see hands on example
+
+# PART II
+
+### What is NPM?
+
+npm is a package manager for the JavaScript programming/scripting language. It is the default package manager for the JavaScript runtime environment Node.js
+
+basically npm makes it easy for JavaScript developers to share and reuse code, and it makes it easy to update the code that you're sharing.
+
+Node Js Installation: https://nodejs.org/en/download/
+Once Installed, run _npm init_
+
+Tip: Entry point is the javascript file that will be invoked when consumers of your module “require” it, this file will include the main logic for your module, or if it is a large module you can export public functions found with other files (typically in the lib directory) Laravel's default entry point is webpack.mix.js
+
+Tip: npm list - to show all installed packages.
+
+### **NPM Install vs NPM Update**
+
+Let's have some hands on example.
+
+for this we will use the package: https://www.npmjs.com/package/gulp
+
+Installing gulp:
+copy this to package.json
+,
+  "dependencies": {
+    "gulp": "3.9.0"
+  },
+
+or just run 
+
+npm install gulp@3.9.0
+
+Some Options:
+--save-dev is used to save the package for development purpose. Example: unit tests, minification.
+--save is used to save the package required for the application to run mostly packages that are needed for production.
