@@ -119,3 +119,9 @@ Some Options:
 --save is used to save the package required for the application to run mostly packages that are needed for production.
 
 npm install --production
+**see hands on example
+
+npm update
+**see hands on example
+
+--END--
