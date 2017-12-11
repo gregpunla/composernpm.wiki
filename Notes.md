@@ -76,6 +76,6 @@ tip: we can also use composer require new/package ~2.5
 
 ** see hands on example
 
-** Using --optimize-autoloader
+** Using --optimize-autoloader**
 
 ** see hands on example
