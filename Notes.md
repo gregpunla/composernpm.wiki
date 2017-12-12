@@ -51,6 +51,8 @@ For more understanding let's have an hands on example.
 
 Let's have larvel Install first: run laravel new nameofproject
 
+then run composer Install
+
 Let's use the package https://github.com/barryvdh/laravel-debugbar as example.
 
 add this to require section of composer.json:
@@ -59,7 +61,7 @@ add this to require section of composer.json:
 
 tip: composer show - to show all installed packages.
 
-then run composer install
+then run composer install again
 
 **see hands on example
 
