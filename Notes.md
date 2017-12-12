@@ -57,7 +57,7 @@ Let's use the package https://github.com/barryvdh/laravel-debugbar as example.
 
 add this to require section of composer.json:
 
-"barryvdh/laravel-debugbar": "3.0.0"
+"barryvdh/laravel-debugbar": "*"
 
 tip: composer show - to show all installed packages.
 
