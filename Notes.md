@@ -101,6 +101,10 @@ Tip: npm list - to show all installed packages.
 
 ### **NPM Install vs NPM Update**
 
+npm install installs all modules that are listed on package.json file and their dependencies.
+
+npm update updates all packages in the node_modules directory and their dependencies
+
 Let's have some hands on example.
 
 for this we will use the package: https://www.npmjs.com/package/gulp
